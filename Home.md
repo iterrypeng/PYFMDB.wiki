@@ -9,4 +9,6 @@ PYFMDB
 )](https://en.wikipedia.org/wiki/Objective-C)
 [![Build Status](https://api.travis-ci.org/iterrypeng/PYFMDB.svg?branch=master)](https://travis-ci.org/iterrypeng/PYFMDB)
 ##Quick Start
-[English](../README.md) [Simplified Chinese](../README_ZH.md) [Traditional Chinese](../README_TW.md)
+* [English](../README.md)
+* [Simplified Chinese](../README_ZH.md)
+* [Traditional Chinese](../README_TW.md)
