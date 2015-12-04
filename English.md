@@ -46,12 +46,13 @@ The codes from CarTable.m  below:
     return st;
 }
 ```
-`PYStructureType`:
+#####`PYStructureType`
 * PYStructureTypeAutoInc = 0,//AUTO INCREAMNT && PRIMARY KEY INT
 * PYStructureTypePrimaryInt = 1,//PRIMARY KEY INT
 * PYStructureTypePrimaryText = 2,//PRIMARY KEY TEXT
 * PYStructureTypeNormalInt = 3,//COMMON COLUMN KEY INT
 * PYStructureTypeNormalText = 4,//COMMON COLUMN KEY TEXT
+
 ###3.CURD and Others
 init Table
 ```
