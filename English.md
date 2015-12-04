@@ -23,7 +23,7 @@ To integrate PYFMDB into your Xcode project using CocoaPods, specify it in your 
 pod 'PYFMDB'
 ```
 #### By Hands
-You can copy the dirs `PYFMDB`和`FMDB` into your project, find the setting  option  `Link Binary With Libraries` and add `libsqlite3.dylib` into it like this:
+You can copy the dirs `PYFMDB`,`FMDB` into your project, find the setting  option  `Link Binary With Libraries` and add `libsqlite3.dylib` into it like this:
 ![](http://blog.devtang.com/images/key-value-store-setup.jpg)
 
 ###2.Create Table
