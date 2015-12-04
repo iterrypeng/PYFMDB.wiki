@@ -181,5 +181,5 @@ Follow and contact me by Email. If you find an issue, just [open a ticket](https
 
 ## License
 
-Kingfisher is released under the MIT license. See LICENSE for details.
+PYFMDB is released under the MIT license. See LICENSE for details.
  
