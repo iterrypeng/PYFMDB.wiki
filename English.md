@@ -117,11 +117,10 @@ where conditions，some of the fields
  NSArray *results = [table selectWithWhere:where andFields:fields];
 ```
 where conditions，some of the fields，paging
-note:"*" = all fields 
 ```
  NSString *where = @"name='BMW'";
  NSString *fields = @"id,wheels";
- //NSString *fields = @"*";
+ //NSString *fields = @"*";//all fields 
 NSArray *results = [table selectWithWhere:where andFields:fields andPage:1 andPageSize:10];//first page，pagesize=10
 ```
 where conditions，some of the fields，paging，order
@@ -131,7 +130,6 @@ some fields order: id,wheel asc
 ```
  NSString *where = @"name='BMW'";
  NSString *fields = @"id,wheels";
- //NSString *fields = @"*";
 NSArray *results = [table selectWithWhere:where andFields:fields andPage:1 andPageSize:10 andOrder:@"id desc"];
 ```
 find one line fields
