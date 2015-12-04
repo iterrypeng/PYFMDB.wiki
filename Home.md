@@ -1,19 +1,20 @@
 PYFMDB
 ==========
 
-![License MIT](https://go-shields.herokuapp.com/license-MIT-blue.png)
+[![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)]()
 ![Pod version](http://img.shields.io/cocoapods/v/PYFMDB.svg?style=flat)
+[![CocoaPods](https://img.shields.io/cocoapods/metrics/doc-percent/PYFMDB.svg)]()
 ![Platform info](http://img.shields.io/cocoapods/p/PYFMDB.svg?style=flat)
 [![Language](http://img.shields.io/badge/language-OC-brightgreen.svg?style=flat
 )](https://en.wikipedia.org/wiki/Objective-C)
 [![Build Status](https://api.travis-ci.org/iterrypeng/PYFMDB.svg?branch=master)](https://travis-ci.org/iterrypeng/PYFMDB)
 ##Other Languages
-[简体中文](简体中文) [繁体中文](繁体中文)
+[简体中文](README_ZH.md) [繁体中文](README_TW.md)
 ## Intro
 PYFMDB base on FMDB, it is an simple ORM!
 The package has three parts，`PYFMDB` support for base CURD，`PYTable` support for init database,table,indexes，and has simple methods for CURD,`PYStructure` define the table's structure.
 ##Quick Getting Started
-###1.Import PYFMDB
+###Import PYFMDB
 #### CocoaPods
 
 [CocoaPods](http://cocoapods.org) is a dependency manager for Cocoa projects.
@@ -26,7 +27,7 @@ pod 'PYFMDB'
 You can copy the dirs `PYFMDB`,`FMDB` into your project, find the setting  option  `Link Binary With Libraries` and add `libsqlite3.dylib` into it like this:
 ![](http://blog.devtang.com/images/key-value-store-setup.jpg)
 
-###2.Create Table
+###Create Table
 Create Table extends `PYTable`，In the demo project, I have named it "CarTable"
 #### Set TableName
 The codes from CarTable.m  below:
@@ -53,7 +54,7 @@ The codes from CarTable.m  below:
 * PYStructureTypeNormalInt = 3,//COMMON COLUMN KEY INT
 * PYStructureTypeNormalText = 4,//COMMON COLUMN KEY TEXT
 
-###3.CURD and Others
+###CURD and Others
 init Table
 ```
 CarTable *table = [[CarTable alloc] init];
@@ -123,9 +124,12 @@ where conditions，some of the fields，paging
  //NSString *fields = @"*";//all fields 
 NSArray *results = [table selectWithWhere:where andFields:fields andPage:1 andPageSize:10];//first page，pagesize=10
 ```
-where conditions，some of the fields，paging，order
-order has "asc","desc"
+where conditions，some of the fields，paging，ordering
+
+ordering has "asc","desc"
+
 one field order: id desc
+
 some fields order: id,wheel asc
 ```
  NSString *where = @"name='BMW'";
@@ -163,6 +167,18 @@ if([table isEmpty]){
  if([table hasWhere:@"name='BMW'"]){
         //Yes
     }
+```
+
+####Origin Sql Support
+execute query sql
+```
+ NSString *sql = @"select * from car";
+ NSArray *results = [table executeQueryWithSql:sql]; 
+```
+execute update sql
+```
+ NSString *sql = @"delete from car where name='BMW'";
+ BOOL result = [table executeUpdateWithSql:sql];
 ```
 
 ####Debug
