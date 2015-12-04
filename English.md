@@ -17,7 +17,7 @@ The package has three parts，`PYFMDB` support for base CURD，`PYTable` support
 #### CocoaPods
 
 [CocoaPods](http://cocoapods.org) is a dependency manager for Cocoa projects.
-To integrate Kingfisher into your Xcode project using CocoaPods, specify it in your `Podfile`:
+To integrate PYFMDB into your Xcode project using CocoaPods, specify it in your `Podfile`:
 
 ``` ruby
 pod 'PYFMDB'
